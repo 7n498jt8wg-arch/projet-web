@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Écrivez-moi</h2>
+ <form action="mailto:junior.mabiala@exemple.cg" method="post" enctype="text/plain">
+   <label for="nom">Votre nom</label>
+   <input id="nom" name="nom" type="text" required><br>
+
+    <label for="courriel">Votre courriel</label>
+    <input id="courriel" name="courriel" type="email" required><br>
+
+   <label for="objet">Objet</label>
+    <select id="objet" name="objet">
+     <option>Proposition de stage</option>
+     <option>Projet Web</option>
+     <option>Autre</option>
+    </select><br>
+
+    <label for="message">Votre message</label>
+    <textarea id="message" name="message" rows="5" maxlength="500" required></textarea><br>
+
+    <label><input type="checkbox" name="copie"> Recevoir une copie</label>
+    <button type="submit">Envoyer</button>
+  </form>
+
+ <footer>
+  <p><a href="index.html">← Retour à l’accueil</a></p>
+ </footer>
+</body>
+</html>
